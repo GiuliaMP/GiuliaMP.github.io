@@ -38,6 +38,9 @@ interests:
 # Education to show in About widget
 education:
   courses:
+    - course: Visiting PhD student
+      institution: Osnabrück University
+      year: Current
     - course: PhD student in Artificial Intelligence
       institution: Sant'Anna school of advanced studies
       year: Current
