@@ -125,11 +125,11 @@ social:
 highlight_name: true
 ---
 
-Hello there! I am a Ph.D. student at the Real-Time Systems (ReTiS) Laboratory, Scuola Superiore Sant’Anna in Pisa. I previously completed my Master’s degree in Data Science and scientific computing at the University of Trieste and hold a Bachelor’s degree in Computer Science from the University of Rome, La Sapienza. My research focuses on studying and improving the robustness and adaptability of Vision Transformers, particularly in driving scenarios and across diverse tasks.
+Hello there! I am a Ph.D. student at Scuola Superiore Sant'Anna in Pisa, with a background in Artificial Intelligence (University of Trieste) and Computer Science (Sapienza University of Rome). My research focuses on the robustness and safety of Vision Transformers, particularly in driving scenarios and across different tasks.
 
-In my spare time, I love exploring Artificial Intelligence applications in video game development. When I am not at the computer, I enjoy exploring the outdoors through hiking and horse riding. Additionally, I love traveling and learning more about different languages, and cultures.
+In my spare time, I love exploring AI applications in gaming, hiking, and discovering new cultures through travel, food, and languages.
 
-Do not hesitate to reach out if you have any questions or would like to connect.
+Do not hesitate to reach out if you have any questions or would like to connect. 
 
 Thank you for visiting!
 {style="text-align: justify;"}
