@@ -38,12 +38,12 @@ interests:
 # Education to show in About widget
 education:
   courses:
-    - course: Visiting PhD student
-      institution: Osnabrück University
-      year: Current
     - course: PhD student in Artificial Intelligence
       institution: Sant'Anna school of advanced studies
       year: Current
+    - course: Visiting PhD student
+      institution: Osnabrück University
+      year: 2026
     - course: MSc in Artificial Intelligence
       institution: University of Trieste
       year: 2023
