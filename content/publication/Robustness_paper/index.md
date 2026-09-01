@@ -1,10 +1,10 @@
 ---
 title: "Benchmarking the Spatial Robustness of DNNs via Natural and Adversarial Localized Corruptions"
 authors:
-- admin 
-- Giulio Rossolini 
-- Alessandro Biondi 
-- Giorgio Buttazzo
+    - admin 
+    - Giulio Rossolini 
+    - Alessandro Biondi 
+    - Giorgio Buttazzo
 #author_notes:
 #- "Equal contribution"
 #- "Equal contribution"
