@@ -55,6 +55,24 @@ sections:
       #   Leave `date_end` empty if it's your current employer.
       #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
       items:
+        - title: PhD Candidate
+          company: Sant'Anna School of Advanced Studies
+          company_url: ''
+          location: Pisa, Italy
+          date_start: '2023-10-01'
+          date_end: ''
+          description: |-
+            * Research on the robustness and reliability of deep learning models for computer vision, with a focus on localized perturbations (natural corruptions and adversarial attacks affecting only part of the input).
+
+        - title: Visiting PhD
+          company: Osnabrück University
+          company_url: ''
+          location: OSVIA Lab - Osnabrück, Germany
+          date_start: '2026-01-01'
+          date_end: '2026-06-30'
+          description: |-
+            * Investigated the limitations of Grounding DINO through systematic failure analysis in autonomous driving scenarios.
+
         - title: Research Assistant
           company: Oslo Metropolitan University
           company_url: ''
@@ -63,7 +81,7 @@ sections:
           date_end: '2022-09-30'
           description: |-
             * Studied and implemented Cellular Automata to efficiently model an unconventional fluid‑based computational system.
-            * Employed Evolutionary Computation for the optimization of the Cellular Automata rules
+            * Employed Evolutionary Computation for the optimization of the Cellular Automata rules.
         
         - title: Teaching Assistant
           company: University of Trieste
