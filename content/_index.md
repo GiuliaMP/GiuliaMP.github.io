@@ -64,10 +64,10 @@ sections:
           description: |-
             * Research on the robustness and reliability of deep learning models for computer vision, with a focus on localized perturbations (natural corruptions and adversarial attacks affecting only part of the input).
 
-        - title: Visiting PhD
-          company: Osnabrück University
+        - title: Visiting PhD researcher
+          company: OSVIA Lab - Osnabrück University
           company_url: ''
-          location: OSVIA Lab - Osnabrück, Germany
+          location:Osnabrück, Germany
           date_start: '2026-01-01'
           date_end: '2026-06-30'
           description: |-

@@ -41,7 +41,7 @@ education:
     - course: PhD candidate in Artificial Intelligence
       institution: Sant'Anna school of advanced studies
       year: Current
-    - course: Visiting PhD student
+    - course: Visiting PhD researcher
       institution: Osnabrück University
       year: 2026
     - course: MSc in Artificial Intelligence
