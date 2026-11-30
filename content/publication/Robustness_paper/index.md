@@ -9,7 +9,7 @@ authors:
 #- "Equal contribution"
 #- "Equal contribution"
 date: "2025-09-14T00:00:00"
-doi: "https://doi.org/10.1016/j.patcog.2025.112412"
+doi: "10.1016/j.patcog.2025.112412"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2025-09-01T00:00:00Z"
