@@ -67,7 +67,7 @@ sections:
         - title: Visiting PhD researcher
           company: OSVIA Lab - Osnabrück University
           company_url: ''
-          location:Osnabrück, Germany
+          location: Osnabrück, Germany
           date_start: '2026-01-01'
           date_end: '2026-06-30'
           description: |-
