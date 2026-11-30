@@ -12,7 +12,7 @@ date: "2023-12-14T00:00:00"
 doi: "10.1109/ACCESS.2023.3342912"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2023-12-14"
+publishDate: "2023-12-14T00:00:00Z"
 
 # Publication type.
 # Accepts a single type but formatted as a YAML list (for Hugo requirements).
