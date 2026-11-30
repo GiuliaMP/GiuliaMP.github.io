@@ -110,8 +110,9 @@ sections:
   - block: markdown
     id: scholarships
     content:
-      title: Scholarships
+      title: Honors & Scholarships
       text: |-
+          * Award recipient at the Department of Excellence in Robotics and Artificial Intelligence workshop, Scuola Superiore Sant'Anna, October 2025 — presenting *Benchmarking the Spatial Robustness of DNNs via Natural and Adversarial Localized Corruptions*
           * [The Cornell, Maryland, max Planck Pre-doctoral Research School](https://cmmrs.mpi-sws.org/), August 2023
           * [Sony AI Scholarship - Summer School on AI \& Games](https://school.gameaibook.org/2022-school/#:~:text=For%20the%20fourth%20International%20Summer,techniques%20in%20and%20for%20games.), August 2022
           * [ABK Women in Games Scholarship](https://careers.activisionblizzard.com/abkinclusioningames), March 2022
