@@ -17,7 +17,7 @@ status:
 superuser: true
 
 # Role/position/tagline
-role: PhD Student
+role: PhD Candidate
 
 # Organizations/Affiliations to show in About widget
 organizations:
@@ -32,13 +32,13 @@ organizations:
 interests:
   - Artificial Intelligence
   - Computer Vision
-  - Reinforcement Learning
+  #- Reinforcement Learning
   - Video Games
 
 # Education to show in About widget
 education:
   courses:
-    - course: PhD student in Artificial Intelligence
+    - course: PhD candidate in Artificial Intelligence
       institution: Sant'Anna school of advanced studies
       year: Current
     - course: Visiting PhD student
@@ -125,7 +125,7 @@ social:
 highlight_name: true
 ---
 
-Hello there! I am a Ph.D. student at Scuola Superiore Sant'Anna in Pisa, with a background in Artificial Intelligence (University of Trieste) and Computer Science (Sapienza University of Rome). My research focuses on the robustness and safety of Vision Transformers, particularly in driving scenarios and across different tasks.
+Hello there! I am a Ph.D. student at Scuola Superiore Sant'Anna in Pisa, with a background in Artificial Intelligence (University of Trieste) and Computer Science (Sapienza University of Rome). My research focuses on the robustness and safety of Computer Vision models, particularly in driving scenarios and across different tasks.
 
 In my spare time, I love exploring AI applications in gaming, hiking, and discovering new cultures through travel, food, and languages.
 
